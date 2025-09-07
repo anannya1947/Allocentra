@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sidebar: #0a2a88;
+  --sidebar-2: #0f3ab6;
+}
+
+.glass {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: saturate(100%) blur(6px);
+}

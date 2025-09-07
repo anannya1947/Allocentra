@@ -1,0 +1,38 @@
+[
+  {
+    "id": "0001",
+    "ip": "100.100.56.10",
+    "credentials": "admin:******",
+    "model": "Dell PowerEdge R7725",
+    "controllers": "PERC H740P",
+    "drives": "4x 1TB SSD",
+    "license": "CoreS",
+    "nic": "2x 10GbE Intel X520",
+    "os": "VMware ESXi 7.0",
+    "status": "online"
+  },
+  {
+    "id": "0002",
+    "ip": "100.27.200.11",
+    "credentials": "root:******",
+    "model": "T560",
+    "controllers": "Smart Array P816i-a",
+    "drives": "6x 2TB HDD",
+    "license": "Enterprise",
+    "nic": "4x 1GbE Broadcom",
+    "os": "Windows Server 2022",
+    "status": "maintenance"
+  },
+  {
+    "id": "0003",
+    "ip": "100.100.81.128",
+    "credentials": "administrator:******",
+    "model": "MX750c",
+    "controllers": "RAID 930-8i",
+    "drives": "8x 960GB SSD",
+    "license": "Datacenter",
+    "nic": "2x 25GbE Mellanox",
+    "os": "RHEL 9",
+    "status": "offline"
+  }
+]
